@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dart:*)",
+      "Read(/Users/david/.config/**)",
+      "Read(/tmp/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

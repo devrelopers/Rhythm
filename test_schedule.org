@@ -1,23 +1,23 @@
-* Morning Focus <2025-08-14 Thu 09:00-11:00>
+* Morning Focus <2025-09-03 Tue 09:00-11:00>
 Deep work on project tasks
 
-* Admin Sweep <2025-08-14 Thu 11:15-11:45>
+* Admin Sweep <2025-09-03 Tue 11:15-11:45>
 Check emails and messages
 
-* Lunch Break <2025-08-14 Thu 12:00-13:00>
+* Lunch Break <2025-09-03 Tue 12:00-13:00>
 Time to recharge
 
-* Afternoon Work <2025-08-14 Thu 13:30-16:00>
+* Afternoon Work <2025-09-03 Tue 13:30-16:00>
 Continue project work
 
-* DONE Morning Review <2025-08-14 Thu 08:30-09:00>
+* DONE Morning Review <2025-09-03 Tue 08:30-09:00>
 Already completed
 
-* Evening Review <2025-08-14 Thu 17:00-17:30>
+* Evening Review <2025-09-03 Tue 17:00-17:30>
 Review day's progress
 
-** Sub-task that should be ignored <2025-08-14 Thu 14:00>
+** Sub-task that should be ignored <2025-09-03 Tue 14:00>
 This won't be parsed
 
-* Late Night Session <2025-08-14 Thu 23:00-01:00>
+* Late Night Session <2025-09-03 Tue 23:00-01:00>
 Overnight work span
